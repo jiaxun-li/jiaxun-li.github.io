@@ -8,14 +8,15 @@
   {{ with resources.Get "media/icon.png" }}<link rel="icon" type="image/png" href="{{ .RelPermalink }}"><link rel="apple-touch-icon" href="{{ .RelPermalink }}">{{ end }}
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="stylesheet" href="{{ "css/academic.css" | relURL }}">
+<style>@media(max-width:360px){header nav{gap:12px;justify-content:space-between;width:100%}}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><a class="wordmark" href="{{ "/" | relURL }}">{{ with resources.Get "media/logo.svg" }}<img class="site-logo" src="{{ .RelPermalink }}" width="36" height="36" alt="">{{ end }}Jiaxun Li <span lang="zh">李佳讯</span></a><nav aria-label="Main navigation"><a href="#papers">Research</a><a href="#background">About</a><a href="{{ "uploads/resume.pdf" | relURL }}">CV</a><a href="#contact">Contact</a></nav></header>
+<header><a class="wordmark" href="{{ "/" | relURL }}">{{ with resources.Get "media/logo.svg" }}<img class="site-logo" src="{{ .RelPermalink }}" width="36" height="36" alt="">{{ end }}Jiaxun Li <span lang="zh">李佳讯</span></a><nav aria-label="Main navigation"><a href="https://jiaxun-li.github.io/blogs/">Blog</a><a href="#papers">Research</a><a href="#background">About</a><a href="{{ "uploads/resume.pdf" | relURL }}">CV</a><a href="#contact">Contact</a></nav></header>
 <main id="main">
   {{ $person := site.GetPage "/authors/admin" }}
   <section class="intro" aria-labelledby="name">
-    <div><p class="eyebrow">University of Michigan · Statistics</p><h1 id="name">Jiaxun Li</h1><p class="lead">Learning theory, generation,<br> and reliable statistical inference.</p>
+    <div><p class="eyebrow">University of Michigan · Statistics</p><h1 id="name">Jiaxun Li</h1><p class="lead">Learning theory, generation, <br>and reliable statistical inference.</p>
     <p>I am a Statistics PhD student at the University of Michigan, advised by Ambuj Tewari and Saptarshi Chakraborty. I study the theoretical foundations of generative learning and the statistical principles behind reliable machine learning evaluation.</p>
     <p>I study how models learn to generate new examples and how to detect AI-generated text after editing. My ongoing work focuses on the reliability and provenance of generative AI.</p>
     <div class="links"><a class="button" href="{{ "uploads/resume.pdf" | relURL }}">Download CV <span aria-hidden="true">↗</span></a><a href="mailto:jasonli@umich.edu">jasonli@umich.edu</a><a href="https://scholar.google.com/citations?user=f_DzQJYAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/jiaxun-li">GitHub</a></div>
@@ -60,7 +61,7 @@
     </div>
   </section>
   </div>
-  <section id="contact" class="contact" aria-labelledby="contact-title"><h2 id="contact-title">Let’s connect.</h2><p>For research collaborations and Summer 2027 internship opportunities:</p><a class="contact-email" href="mailto:jasonli@umich.edu">jasonli@umich.edu ↗</a><p class="personal">Outside research, I enjoy indie games, tennis, photography, movies, and progressive rock. <a href="https://jiaxun-li.github.io/blogs/">Personal blog ↗</a></p></section>
+  <section id="contact" class="contact" aria-labelledby="contact-title"><h2 id="contact-title">Let’s connect.</h2><p>For research collaborations and Summer 2027 internship opportunities:</p><a class="contact-email" href="mailto:jasonli@umich.edu">jasonli@umich.edu ↗</a><p class="personal">Outside research, I enjoy indie games, tennis, photography, movies, and progressive rock.</p></section>
 </main><footer>© {{ now.Year }} Jiaxun Li <span>Ann Arbor, Michigan</span></footer>
 </body></html>
 
